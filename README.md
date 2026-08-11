@@ -1,8 +1,5 @@
 # File-Integrity-Monitor
 Python based File Integrity Monitoring tool uses SHA-256 hashing to establish a baseline and detect unauthorized changes in files
-# File Integrity Monitor
-
-A Python-based file integrity monitoring tool that uses SHA-256 hashing to detect changes made to a file.
 
 ## Features
 
